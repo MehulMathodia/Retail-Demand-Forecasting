@@ -56,15 +56,13 @@ Prerequisites: Ensure you have Python and the following libraries installed:
 pip install pandas matplotlib seaborn statsmodels prophet jupyter
 
 
-Download the Repository: Clone or download this GitHub repository to your local machine. You should have two main files:
+Download the Repository: Clone or download this GitHub repository to your local machine. The main file is:
 
 Demand_Forecasting_for_Retail.ipynb
 
-rossmann-store-sales.zip
-
-Unzip the Data: Unzip the rossmann-store-sales.zip file. This will extract the necessary train.csv and store.csv files into the same directory as your notebook.
+Get the Data: Download the data from https://www.kaggle.com/c/rossmann-store-sales (needs a free Kaggle account) and put train.csv and store.csv in the same directory as the notebook.
 
 Launch and Run: Open the Demand_Forecasting_for_Retail.ipynb notebook in Jupyter and run the cells in order. The notebook is configured to read the data files from the local directory.
 
 Data Source
-The data used is the "Rossmann Store Sales" dataset from Kaggle, included in this repository as rossmann-store-sales.zip.m0d
+The data used is the "Rossmann Store Sales" dataset from Kaggle: https://www.kaggle.com/c/rossmann-store-sales. It is not included here because it is competition data.m0d
